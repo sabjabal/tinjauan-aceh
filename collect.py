@@ -12,6 +12,27 @@ KAT=[('Bencana','banjir|longsor|gempa|tsunami|kebakaran|bencana|pengungsi'),('Ke
 ('Budaya','budaya|adat|festival|seni|sejarah|wisata'),('Politik',r'dpra|dprk|\bdpr\b|partai|pilkada|otsus|uupa|\bgam\b|bendera|gubernur|bupati|wali kota'),('Sosial','bantuan|miskin|sosial|warga')]
 KAT=[(k,re.sub(r'(?<=[|])(seni|adat|jalan|bank|pasar|sabu|sosial)(?![a-z])',r'\\b\1\\b',p).replace('harga',r'\bharga')) for k,p in KAT]
 STOP=set('aceh yang untuk dengan akan dari pada dalam warga kabupaten kota pemerintah provinsi hari jadi oleh saat usai tahun banda timur utara barat selatan tengah'.split())
+TAMBAH={'Politik':r'\b(?:ppp|pkb|pks|golkar|gerindra|nasdem|demokrat|kip|dprd|bupati|wagub|sekda)\b','Hukum':r'polres|polsek|curanmor|pencuri|judi|khalwat','Infrastruktur':r'pembangunan|huntara|hunian|drainase|pdam','Pendidikan':r'pelajar|santri|dayah|beasiswa','Sosial':r'zakat|baitul mal|yatim|santuni|donasi','Budaya':r'zikir|maulid|ramadhan'}
+KAT=[(k,p+'|'+TAMBAH[k] if k in TAMBAH else p) for k,p in KAT]+[('Olahraga',r'olahraga|atlet|sepak ?bola|persiraja|turnamen|porprov|\bpora\b')]
+BUANG=STOP|set(' '.join(WIL).lower().split())|set('raya jaya gelar minta siap warga aceh bupati wali gubernur pemkab pemko polres masyarakat korban dua tiga ini itu dan'.split())
+TOKOH=[(n,re.compile(r'\b(?:'+'|'.join(map(re.escape,v))+r')\b')) for n,v in json.load(open('tokoh.json',encoding='utf8')).items()]
+def kunci(t): return {w for w in re.findall('[a-z0-9]+',t.lower()) if (len(w)>2 or w.isdigit() and len(w)>1) and w not in BUANG}
+def kelompokkan(auto):
+    # Bandingkan hanya dengan judul pertama kelompok agar topik tidak melebar.
+    idx={}; grup=[]
+    for e in sorted(auto,key=lambda e:e.get('ts',e['tgl'])):
+        low=e['ket'].lower(); a=kunci(low); hari=dt.date.fromisoformat(e['tgl']); best=None; skor=0
+        for i in sorted({i for w in a for i in idx.get(w,())}):
+            g=grup[i]; n=len(a&g['k']); s=n/len(a|g['k'])
+            if (hari-g['h']).days<=7 and (g['wil']==e['wil'] or 'Seluruh Aceh' in (g['wil'],e['wil'])) and (n>=3 and s>=.34 or n>=2 and s>=.5) and s>skor: best,skor=g,s
+        if best is None:
+            best=dict(k=a,h=hari,wil=e['wil'],isu=e['ket'],kat=next((k for k,r in KAT if re.search(r,low)),'Lainnya'))
+            for w in a: idx.setdefault(w,[]).append(len(grup))
+            grup.append(best)
+        e['isu']=best['isu']; e['kat']=best['kat']; e.pop('tokoh',None)
+        t=[n for n,r in TOKOH if r.search(low)]
+        if t: e['tokoh']=t
+    return auto
 def get(u):
     for i in range(2):
         try: return urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'TinjauanID/1.0'}),timeout=12).read()
@@ -67,16 +88,11 @@ def main():
     for title,url,dom,t,desc in sorted(items,key=lambda x:x[3]):
         title=re.sub(r'\s+([,.:;?!%])',r'\1',' '.join(title.split())); low=title.lower(); m=media(dom)
         if not url.startswith('http') or url in seen or (m,title) in titles or (m not in LOKAL and not re.search(area,low)): continue
-        day=t.astimezone(WIB).date(); since=str(day-dt.timedelta(days=7)); a=tok(title); best=None; score=0; wil=next((w for w in WIL if re.search(r'\b'+w.lower()+r'\b',low)),'Seluruh Aceh')
-        for e in data:
-            if e.get('media') and e['tgl']>=since and e['wil']==wil:
-                b=tok(e['ket']); s=len(a&b)/max(1,len(a|b))
-                if (s>=.3 or len(a&b)>=4) and s>score: best,score=e,s
-        kat=best['kat'] if best else next((k for k,r in KAT if re.search(r,low)),'Lainnya')
+        day=t.astimezone(WIB).date(); wil=next((w for w in WIL if re.search(r'\b'+w.lower()+r'\b',low)),'Seluruh Aceh')
         if not desc and 'news.google' not in url and n<80: desc=og(url); n+=1
-        data.append(dict(ring_isi=desc,ts=t.astimezone(WIB).isoformat(),isu=best['isu'] if best else title,kat=kat,tgl=str(day),skor=25,ket=title,url=url,media=m,wil=wil))
+        data.append(dict(ring_isi=desc,ts=t.astimezone(WIB).isoformat(),isu=title,kat='Lainnya',tgl=str(day),skor=25,ket=title,url=url,media=m,wil=wil))
         seen.add(url); titles.add((m,title))
-    auto=sorted((e for e in data if e.get('media')),key=lambda e:e['tgl'])[-12000:]
+    auto=kelompokkan(sorted((e for e in data if e.get('media')),key=lambda e:e['tgl'])[-12000:])
     json.dump([e for e in data if not e.get('media')]+auto,open('data.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
     print('total',len(data))
 if __name__=='__main__': main()

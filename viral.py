@@ -9,7 +9,8 @@ KATA_ACEH = ["aceh", "lhokseumawe", "langsa", "sabang", "subulussalam", "meulabo
              "takengon", "bireuen", "sigli", "pidie", "gayo", "simeulue", "singkil",
              "mualem", "dek fadh", "dpra"]
 STOP = set("di ke dari dan yang untuk pada dengan ini itu akan aceh warga "
-           "usai jadi soal saat hingga oleh kota kabupaten".split())
+           "usai jadi soal saat hingga oleh kota kabupaten "
+           "nagan raya jaya pidie bener meriah gayo lues banda barat timur utara selatan tengah besar tenggara daya".split())
 BOBOT = {"media": 40, "youtube": 25, "trends": 15}
 
 def ambil(url):
