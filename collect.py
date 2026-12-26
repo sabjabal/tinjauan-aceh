@@ -1,0 +1,54 @@
+import json,re,sys,time,datetime as dt,urllib.request,urllib.parse,xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
+WIB=dt.timezone(dt.timedelta(hours=7))
+FEEDS=['https://aceh.antaranews.com/rss/terkini.xml']  # tambahkan RSS media lain di sini
+GDELT='https://api.gdeltproject.org/api/v2/doc/doc?query=aceh%20sourcecountry:ID&mode=artlist&format=json&maxrecords=250&timespan=2d&sort=datedesc'
+WIL='Aceh Barat Daya,Aceh Barat,Aceh Besar,Aceh Jaya,Aceh Selatan,Aceh Singkil,Aceh Tamiang,Aceh Tenggara,Aceh Tengah,Aceh Timur,Aceh Utara,Banda Aceh,Bener Meriah,Bireuen,Gayo Lues,Langsa,Lhokseumawe,Nagan Raya,Pidie Jaya,Pidie,Sabang,Simeulue,Subulussalam'.split(',')
+KAT=[('Bencana','banjir|longsor|gempa|tsunami|kebakaran|bencana|pengungsi'),('Keamanan & HAM','tembak|bentrok|komnas ham|kekerasan|konflik lahan'),
+('Hukum','korupsi|tersangka|polisi|polda|jaksa|kejari|pengadilan|sidang|narkoba|sabu|ditangkap|vonis'),('Ekonomi','ekonomi|inflasi|harga|umkm|investasi|bank|pasar|petani|nelayan'),
+('Pendidikan','sekolah|siswa|guru|kampus|mahasiswa|universitas'),('Kesehatan','kesehatan|rumah sakit|rsud|dokter|penyakit|stunting'),
+('Lingkungan','gajah|harimau|hutan|tambang|sampah|lingkungan'),('Infrastruktur','jalan|jembatan|listrik|bandara|pelabuhan|irigasi'),
+('Budaya','budaya|adat|festival|seni|sejarah|wisata'),('Politik',r'dpra|dprk|\bdpr\b|partai|pilkada|otsus|uupa|\bgam\b|bendera|gubernur|bupati|wali kota'),('Sosial','bantuan|miskin|sosial|warga')]
+KAT=[(k,re.sub(r'(?<=[|])(seni|adat|jalan|bank|pasar|sabu|sosial)(?![a-z])',r'\\b\1\\b',p).replace('harga',r'\bharga')) for k,p in KAT]
+STOP=set('aceh yang untuk dengan akan dari pada dalam warga kabupaten kota pemerintah provinsi hari jadi oleh saat usai tahun banda timur utara barat selatan tengah'.split())
+def get(u):
+    for i in range(3):
+        try: return urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'TinjauanID/1.0'}),timeout=30).read()
+        except Exception as e: err=e; time.sleep(8)
+    raise err
+def gdelt():
+    for a in json.loads(get(GDELT),strict=False).get('articles',[]):
+        yield a['title'],a['url'],a['domain'],dt.datetime.strptime(a['seendate'],'%Y%m%dT%H%M%SZ').replace(tzinfo=dt.timezone.utc)
+def rss(u):
+    for i in ET.fromstring(get(u)).iter('item'):
+        try: d=parsedate_to_datetime(i.findtext('pubDate'))
+        except Exception: continue
+        yield i.findtext('title',''),i.findtext('link',''),urllib.parse.urlparse(u).netloc,d if d.tzinfo else d.replace(tzinfo=WIB)
+def media(d):
+    p=d.split('.'); n=3 if len(p)>2 and p[-1]=='id' and p[-2] in ('co','or','go','ac','web','my') else 2
+    return '.'.join(p[-n:])
+def tok(t): return set(re.findall('[a-z0-9]{4,}',t.lower()))-STOP
+def main():
+    data=json.load(open('data.json',encoding='utf8'))
+    seen={e['url'] for e in data if e.get('media')}; titles={(e['media'],e['ket']) for e in data if e.get('media')}
+    items=[]; ok=0
+    for name,src in [('GDELT',gdelt)]+[(u,lambda u=u:rss(u)) for u in FEEDS]:
+        try: got=list(src()); items+=got; ok+=1; print(name,len(got))
+        except Exception as e: print(name,'GAGAL',e)
+    if not ok: sys.exit('Semua sumber gagal')
+    area=r'\b(?:aceh|'+'|'.join(w.lower() for w in WIL)+r')\b'
+    for title,url,dom,t in sorted(items,key=lambda x:x[3]):
+        title=re.sub(r'\s+([,.:;?!%])',r'\1',' '.join(title.split())); low=title.lower(); m=media(dom)
+        if not url.startswith('http') or url in seen or (m,title) in titles or not re.search(area,low): continue
+        day=t.astimezone(WIB).date(); since=str(day-dt.timedelta(days=7)); a=tok(title); best=None; score=0; wil=next((w for w in WIL if re.search(r'\b'+w.lower()+r'\b',low)),'Seluruh Aceh')
+        for e in data:
+            if e.get('media') and e['tgl']>=since and e['wil']==wil:
+                b=tok(e['ket']); s=len(a&b)/max(1,len(a|b))
+                if (s>=.3 or len(a&b)>=4) and s>score: best,score=e,s
+        kat=best['kat'] if best else next((k for k,r in KAT if re.search(r,low)),'Lainnya')
+        data.append(dict(isu=best['isu'] if best else title,kat=kat,tgl=str(day),skor=25,ket=title,url=url,media=m,wil=wil))
+        seen.add(url); titles.add((m,title))
+    auto=sorted((e for e in data if e.get('media')),key=lambda e:e['tgl'])[-6000:]
+    json.dump([e for e in data if not e.get('media')]+auto,open('data.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+    print('total',len(data))
+if __name__=='__main__': main()
