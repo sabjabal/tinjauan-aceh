@@ -13,6 +13,7 @@ jobs:
           distribution: temurin
           java-version: 21
       - run: npm install
+      - run: cp sorotan.html index.html
       - run: python3 siapkan.py web
       - run: npx cap add android
       - run: npx cap sync android
