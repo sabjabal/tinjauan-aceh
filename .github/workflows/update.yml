@@ -11,8 +11,13 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: python3 collect.py
+      - run: python3 viral.py
+        continue-on-error: true
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       - run: |
           git config user.name "bot"
           git config user.email "bot@users.noreply.github.com"
           git add data.json
+          if [ -f viral.json ]; then git add viral.json; fi
           git diff --cached --quiet || (git commit -m "Update data" && git push)

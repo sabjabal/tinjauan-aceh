@@ -19,7 +19,7 @@ header{background:#000;text-align:center;padding:6px}header img{width:264px;max-
 <div id="filter"><div class="g" id="per"></div>
 <div class="two"><input type="date" id="ref" aria-label="Sampai tanggal"><input id="q" type="search" placeholder="Cari isu" aria-label="Cari isu"><select id="fw" aria-label="Wilayah"><option value="">Semua wilayah</option></select></div>
 <div class="chips" id="chips"></div><label class="m"><input type="checkbox" id="fo"> Hanya isu yang diikuti</label></div>
-<section id="s0"></section><section id="s1" hidden></section>
+<section id="vr"></section><section id="s0"></section><section id="s1" hidden></section>
 <section id="s2" hidden><form id="f" class="c"><b>Catatan pribadi (hanya tersimpan di HP Anda)</b>
 <input name="isu" list="names" required placeholder="Nama isu" maxlength="100"><datalist id="names"></datalist>
 <select name="kat"></select><input name="wil" required placeholder="Kabupaten/kota" list="wils"><datalist id="wils"></datalist><input type="date" name="tgl" required aria-label="Tanggal">
@@ -80,7 +80,7 @@ function draw(){
 function lists(){for(const[id,k]of[['#names','isu'],['#wils','wil']])$(id).replaceChildren(...uniq(k).slice(0,200).map(v=>new Option(v)));
  const w=$('#fw'),cur=w.value;w.replaceChildren(new Option('Semua wilayah',''),...uniq('wil').map(v=>new Option(v,v)));w.value=cur}
 const pick=(box,list,fn)=>list.forEach(([n,v],i)=>{const b=el('button','',n);b.setAttribute('aria-pressed',i===(box==='#per'?1:0));b.onclick=()=>{[...$(box).children].forEach(c=>c.setAttribute('aria-pressed',c===b));fn(v)};$(box).append(b)});
-pick('#nav',[['Ringkasan',0],['Isu',1],['Catatan',2],['Tentang',3]],v=>{tab=v;[0,1,2,3].forEach(i=>$('#s'+i).hidden=i!==v);$('#filter').hidden=v>1});
+pick('#nav',[['Ringkasan',0],['Isu',1],['Catatan',2],['Tentang',3]],v=>{tab=v;[0,1,2,3].forEach(i=>$('#s'+i).hidden=i!==v);$('#filter').hidden=v>1;$('#vr').hidden=v!==0});
 pick('#per',[['Hari',1],['Minggu',7],['Bulan',30],['Tahun',365]],v=>{days=v;draw()});
 const KATS=['Politik','Hukum','Sosial','Budaya','Ekonomi','Keamanan & HAM','Bencana','Lingkungan','Pendidikan','Kesehatan','Infrastruktur','Lainnya'];
 KATS.forEach(k=>f.kat.append(new Option(k,k)));
@@ -94,6 +94,15 @@ if(WEB_URL){const a=el('a','','Halaman kontak dan privasi');a.href=WEB_URL;a.tar
 lists();draw();
 const pull=()=>DATA_URL&&fetch(DATA_URL,{cache:'no-store'}).then(r=>r.json()).then(d=>{if(Array.isArray(d)){data=d;save('data',d);lists();draw()}}).catch(()=>{});
 pull();setInterval(pull,9e5);
+function viral(d){if(!Array.isArray(d?.isu))return;const box=$('#vr'),src=d.sumber||[];
+ const link=(c,u,t)=>{if(!/^https?:\/\//.test(u))return;const a=el('a','',t);a.href=u;a.target='_blank';a.rel='noopener';c.append(a)};
+ box.replaceChildren(el('h2','','Viral 24 jam'),el('p','m',`Diperbarui ${new Date(d.diperbarui).toLocaleString('id-ID')}. Skor dihitung dari jumlah media${src.includes('trends')?', Google Trends':''}${src.includes('youtube')?', YouTube':''}.`));
+ d.isu.slice(0,5).forEach(x=>{const c=el('div','c'),t=el('div','t');t.append(el('span','',x.judul),el('span','',x.skor));
+  c.append(t,bar(x.skor),el('div','m',`${x.jumlah_media} media${x.dicari_di_google?', dicari di Google':''}`));link(c,x.link,'Buka sumber');box.append(c)});
+ (d.medsos||[]).forEach(m=>{const c=el('div','c');link(c,m.link,m.judul||'Unggahan '+m.platform);c.append(el('div','m','Sudah dicek redaksi: '+m.cara_cek));box.append(c)})}
+viral(load('viral',null));
+const pullViral=()=>DATA_URL&&fetch(DATA_URL.replace(/data\.json$/,'viral.json'),{cache:'no-store'}).then(r=>r.json()).then(d=>{save('viral',d);viral(d)}).catch(()=>{});
+pullViral();setInterval(pullViral,9e5);
 (async()=>{const A=window.Capacitor?.Plugins?.AdMob;if(!A)return;$('#ad').hidden=true;try{await A.initialize();if(A.showPrivacyOptionsForm){$('#priv').hidden=false;$('#priv').onclick=()=>A.showPrivacyOptionsForm().catch(()=>{})}const c=await A.requestConsentInfo();
  if(c.isConsentFormAvailable&&c.status==='REQUIRED')await A.showConsentForm();
  await A.showBanner({adId:AD_ID,adSize:'ADAPTIVE_BANNER',position:'BOTTOM_CENTER',isTesting:TEST})}catch(e){console.warn(e)}})();
