@@ -1,41 +1,73 @@
 {
-  "diperbarui": "2026-12-30T07:16:27.404864+00:00",
+  "diperbarui": "2026-12-30T09:56:21.396400+00:00",
   "sumber": [
     "media",
     "trends"
   ],
   "isu": [
     {
+      "judul": "Banda Aceh Larang Perayaan Tahun Baru",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOelVYejFnaFFqMThpTTF4OXRNTjRUUzFSUE5FaDZReENCNEdwVlQyZVo3SkhmcER6SjhzUnc1TjNLeXRJUE5VOTZVaFk4Z2hFRkZPdHRiVzk4eEhiY3AwWHlMU2pXRnF6Yi1QVWxsSlJabHFmUlBxWjh6QjZVTHJNUnhaNm9nVExNanfSAY8BQVVfeXFMTTJQaWpTUk1CWWtQTHJRMjNIX1JZNGdoMGgxWDM3S2dlZ0dwNG51WlItVGNfeXFjV2FaSzkwbEFORVlQd091cGV4eU9hMlpUeURNSjlBQS1tNHdkcGtUQnpfcXNkcDh2RjhncmdHeklXZW1GQ2Q2Z1BCWlI2dVgwbEJxVmJ5TmE1Z0pYelAtamc?oc=5",
+      "jumlah_media": 5,
+      "tayangan_youtube": 0,
+      "dicari_di_google": false,
+      "skor": 73
+    },
+    {
+      "judul": "Kasus Kriminal di Aceh Meningkat, Polda Catat 7.434 Perkara Sepanjang 2026",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaURZU19SeGdTZy1yTWk0RGpaMDVoYUFqVUc4RzdRYnBYX0Nsak5YYnN2TTF2UGNKYnp1a3FhVWhmZHJ3QzctNmlmMHV1YWlHZjU5VU4xbGlHdzNiNEx6Q1c3YUs1UHJRUmpBa3E0cDhrZ1lCYWNxWnBDRmRiVnVEb0hsdHB5QXo2YVdpd0dZcUlfN2NmU0gydTY5R2dPQ2c?oc=5",
+      "jumlah_media": 3,
+      "tayangan_youtube": 0,
+      "dicari_di_google": false,
+      "skor": 44
+    },
+    {
       "judul": "Polda Aceh Tertibkan Knalpot Brong, 3.263 Unit Dimusnahkan Sepanjang 2026",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMlJTU2I1UGxxTTRDdHViMnZrRDZjekJzVkt1Z1lsTTB1cTl0NWRtNDBteXJySU5GVnBVaE9DbVIycG1aSGNxdjYxd0pGWVlvdU12WGFNS1o2UVMtS1djMHJQWmFCdUNYOEtJY3E0alNkYXFzQ1k0aFdtcThNOFdNaDRRS05pOC1hU0MxN1hUNWw4WUFGZ1FqSFBHMmN5NU1ySEpFRjk5TGttVXZySzZZa0hSd1M1ZGsx?oc=5",
       "jumlah_media": 3,
       "tayangan_youtube": 0,
       "dicari_di_google": false,
-      "skor": 73
+      "skor": 44
+    },
+    {
+      "judul": "Pemprov Aceh Bantah Isu Mualem Istirahat Total Enam Bulan",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRlJnanNnTy1BbDdHdUFwQm5LMXM4QmRmNUJkS1UwUHVaZ1Q1bmpGOHRlRHBZbFJVTkVJaW9oeFQxRE9hTUpEU1pCSWpVZU1ES0xSWUVPYnpaVUpGTWpsTlZQb3RreXEydnE1TVRQS2ZTMFJXWVZzOXEySnFjbXBReXgwOWJ3eEJsSzNPWUpDSENwUG1pbVB6ZDltcENXcm5iT0tFVUtQNXp0Zw?oc=5",
+      "jumlah_media": 2,
+      "tayangan_youtube": 0,
+      "dicari_di_google": false,
+      "skor": 29
+    },
+    {
+      "judul": "PN Tapaktuan Gandeng Polres Aceh Selatan, Dorong Budaya Tertib Berlalu Lintas",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1JLWGo5Z2RlUGxOMDBhb05XcUhWeEFnbUhpLWdGbjgzRm5ueFJSa0s1M0xaQ2RBRTAyaloxQ2NSa1k1NUdrQXl0MVlfY2JQVWVyLXM5U3JkMk11NkJoTngyTDhvODhNZHI4Yk1VU1FNVUNJZ2FfaDBOTEdkNm5HWTdjc3RnSk9QS0lJQ21hRS12cXlZcVBjTU1YTF80aEx0X0tJWFBrQV9acXoyNkcyTlJoVQ?oc=5",
+      "jumlah_media": 2,
+      "tayangan_youtube": 0,
+      "dicari_di_google": false,
+      "skor": 29
+    },
+    {
+      "judul": "Enam Rancangan Qanun Aceh Masuk Tahap Pembahasan, DPR Aceh dan Pemerintah Sampaikan Pandangan",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYm4waV9fT1lNQmN1NllldUxFNjhTYl9jSjRydzB2SnVwNnppd20tOGVNQXBiLXFQTlc1dU9mU2FlQjV5ano1b1NBQW03RXV2Rk9UUVJiZHV6SC1BYjUyMklSZzZRNXhDWlVWY1ZwNVl2eDVSLVFtemRjN0hHSzd3ODBFcW53RW5ITGJ6ZllJWWRQdDFPeVR4MEg3RjU3WUR2QjVaWkNqbVZURWZ5M1N0aHVtNjF2UWhpUmtLNGt3NWxfeE9HWXJuODhWclV1M1RORnZEdVd2YmREUTEtSGNJaw?oc=5",
+      "jumlah_media": 2,
+      "tayangan_youtube": 0,
+      "dicari_di_google": false,
+      "skor": 29
     },
     {
       "judul": "Enam Rancangan Qanun Prolega 2026 Disetujui, Pj. Sekda Sampaikan Pendapat Gubernur",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV295cGpCMlp3VW1WN0N3dkpTd0FweWVRTGk1anlqV25fNHpvbG5keTBVTG42VEJCclp0ekw1cE9yYV9iUXNLSGx4dVNHYnVFX1FSVzdkQ29IWmRLcTRjS2VXRTU1RkZMUEZ5MEFYV2RXWGFwWmhWX2pkc1QyZ1FiX0ZWYXdQcGMtekQzeFQ0RXJTS1lVZUpBSmROTkxBNGpyQjBzMHZkS2ZJclN1M0FhaFJZUXVoR1FCSGNBdVRsUGVsbENqQjVCMUxiZ0lseWMxb1ZzWUoxOA?oc=5",
-      "jumlah_media": 3,
-      "tayangan_youtube": 0,
-      "dicari_di_google": false,
-      "skor": 73
-    },
-    {
-      "judul": "Pangdam IM Pererat Silaturahmi dengan Insan Pers Aceh, PWI Harapkan Sinergi hingga Tingkat Babinsa",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZUpKc29BdTgzdFNrYWdQMUpFRDBBLUFDUlRMQTVnenR2RHpTNC1nd3owb2VIWEZCcVNWVU14UDc1ZDZtNmpFZ1dSdjNSRlpPQXNmVVpraGNzQlF5RFVFS2pKcTg5RlJSZF9nZGlWY0x6SF80RmlkOE15OGNHLWtHbDJzSXNOUVFfTzU4VWxTcDFLdV9yaVRfYTNIeUR3a2VBelFtcnB0QnVQZ2hOSXBsamx6Q0lKVFRMTTBueg?oc=5",
-      "jumlah_media": 3,
-      "tayangan_youtube": 0,
-      "dicari_di_google": false,
-      "skor": 73
-    },
-    {
-      "judul": "Berita Aceh Besar Juara Overall Best Of The Best MATCH 2026",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXdMUGVZWFdwUmJUdzRlaFVyNUJzRGM5aEpGYVNQWXVWN1E5QXJXUVdfNWhlSm1NeVQ5QllSUEVtVDdkMGJ2THRwck1yTHA3bVlXX19uVjE5U2JzdU9MbVhNQkR2RjY5bFI3bFNHLXV0ZkFGR3hSRnNNT21fbE5jWk94YXlUcmhKTXhLXzBxa2pFNjZrelJKZ1E0clpwOHBhWWpmZ3BZeHVIUkNz?oc=5",
       "jumlah_media": 2,
       "tayangan_youtube": 0,
       "dicari_di_google": false,
-      "skor": 48
+      "skor": 29
+    },
+    {
+      "judul": "Wagub Dek Fadh Resmikan Jembatan Teupin Mane, Sampaikan Terima Kasih kepada Presiden Prabowo dan Kementerian PU",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTm9ZQ1lmcS02UTljVnBueGtBSFlPNktqUkF2bVhtdWp2QTBfb2pOTlJyTm00Y1k1N1NVZUpJampIY1BDYk01ek10by16T3g1dU5IRjVONWF1UUQ1WmZqQVk2RHJPWkhXaVhPQzE0Y0hrT1VUQmt2OXVEbEdBbWZTa1pyNDRjNUdTNWR3SnN2WGoyakxqcXV4VEROeDc0bHZUeU1mR0NqU1k5VDJpU1ZEeHlOM2xRdi1xc1ZMSm40Yjktbm9nZzFJNVlfTE1jRXdFNjNjb2o0bmhKV2wzTlRyelpua3ZBLS1YMzRzYU5vM0NNc3k5LVlBQ0M2ODZWNDQ?oc=5",
+      "jumlah_media": 2,
+      "tayangan_youtube": 0,
+      "dicari_di_google": false,
+      "skor": 29
     },
     {
       "judul": "23 Warga Kampung Aceh Batam Minta Suntik Mati, Syaratnya Disaksikan Prabowo hingga Kapolri",
@@ -43,55 +75,47 @@
       "jumlah_media": 2,
       "tayangan_youtube": 0,
       "dicari_di_google": false,
-      "skor": 48
+      "skor": 29
     },
     {
-      "judul": "BMKG Ingatkan Warga Aceh Waspada Angin Kencang dan Hujan hingga Malam Tahun Baru",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTHhTazJRbWhzMVFmZ3lZTWxQUDNjcXVHblBFREJTc000cEplYjZ2S2Z0Uk4wd01wbWpPNmoteTJoYXBKS212Sy1hT1FNZjVlUVJMN1ZlQXJtS21IYWNKRnB1MUY4UGlFTV9NU0h0QzJCS0NtdDdKUDNnZ2ZrZ0VlT29oM3E0d0FxUl9OOHA3WmRCMGYxa2ZpOC1kSGFTZHk5QnVlbXVNQVF4ZloxMTNqQkd1QVRneUxOalBEeU9IblJqQWxhR00zRg?oc=5",
+      "judul": "Jembatan Teupin Mane Resmi Dibuka, Perkuat Konektivitas Bireuen–Aceh Tengah",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2ZTYzNUZmxXRmQzQ2hDNnVUQUlabUI1a2tiQUF1OW9kX1ZtMUt4c29vZ2ZyTHZxd21HeWl4SmxHNlF4Nm5TVlRqYUdQckNiMXdoVS1fY3llWEg5NUt1VFp3enBDV09mYklhRkRDTnJ1d2o4R0lVd09GUTZPUmJ0WmsweWJxYW5UdWtXdk1MSVVRYl8xWGUyUTZ3Tk5aVjJEeXh5TTJ5OVNFS3FUa1FsaUpubw?oc=5",
       "jumlah_media": 2,
       "tayangan_youtube": 0,
       "dicari_di_google": false,
-      "skor": 48
+      "skor": 29
     },
     {
-      "judul": "61 Kasus Kecelakaan Terjadi di Aceh Singkil Sepanjang 2026 Naik 15 Persen",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUlNVbnpBd1RRb1V1NXg3SXFyNTYzVXR5U2xBczhKZlF5VXFvNWNxTmhKenB3QkZxeWZhd2RTTFlKSkdTZjhMYURac3dYaDcyS3VKLVFPSVIwSlBKRUplVzA1c3pTSWhUVFJMTnpsMUIzSHFaX3h2UEJLTUhVMDVMVFZRUkZmRm5HT0lEOVBUMHhja244bGZHT1ZLbnk0SUx6OFdKWEJNVzBFc0U4cXJGR2N4RENLVUdrRTRr?oc=5",
+      "judul": "Di Banda Aceh Sepanjang 2026, 39 Orang Mennggal Dunia di Jalan Raya",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMjAzMzlpMWFKZC1ra29Hck1yTUJZcXZoT2RWakNGTW85b1N4LWU2M05IR3NSZ3BVS2EzZGotQUk2aG03Q1I5MG9MWnA5Tnd1b2xMT25VejgxeFdFZnZzLUpWcEppOHFKd05DZWhqLUJocGJPRmpuUVRvYnFrdUtOTTdILTYtVU1NSi1saUxrQlpfTlBNRVlqb214bE0?oc=5",
       "jumlah_media": 2,
       "tayangan_youtube": 0,
       "dicari_di_google": false,
-      "skor": 48
+      "skor": 29
     },
     {
-      "judul": "ACPD Desak Reformasi Pengelolaan Dana Otsus Aceh",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOVM1QzJ5Q2J1Mm83NFJkTzNSeXFaazQyU3g3dE5JaEFhNVhqQ2ZRR2drY2ZiTFdKcmF4N0x5UXpXc0cxM2pEd2JGNkVjX204X1JsSUQ4VlNyT3NCcGdaR1lpWTRNcDU4SW1kTFhZS2Y2czhUbV9oeGMtb01QLUhvRnVMelY?oc=5",
+      "judul": "Kriteria, Persyaratan Dan Rekrutmen Personalia Badan Pengelolaan Dana Otsus Aceh",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRlVEMW1fM0VxOVdNWXZuMFMzX1VycXFtamU5akh6cDBfZ0dCaFVFRE1hWk5WOVJuZDNaRlBFbHRaTG8tX1NuZHE0eF8yNWtuZnNYS2Z2X01PdG15cTNKTmdqa1dMSGZ5WlktYk9iZ3d6OFhPMG8xOHBQanhEaXZ5MFl2emRCczNNaWZxNG9aTzBYYVF5LUZyb01WdUZqbkVzVWxNajlHbDY5ZTRidWhWVVIwTEl3dVRqVFYydnR1WGU?oc=5",
       "jumlah_media": 2,
       "tayangan_youtube": 0,
       "dicari_di_google": false,
-      "skor": 48
+      "skor": 29
     },
     {
-      "judul": "Usman Abdullah: Saatnya Partai Aceh Memberi Ruang kepada Generasi Muda, Selamat untuk Sunnyl Ikbal",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYzd2cU9JNmszY0tQN3dUSFVXbWZHMjBkVkljMmdlMVdaTUxSeVhUTjNKejRMQzNWank0d3VDMm45MmU4dW83X3lvQ1RldUoycFA3NnI1OUtIS1EtNXR1NHozQVgtZTRtcDRCclNYSF9WNXlLeHVjSDA5STlYWUJrOHBYNGVYb0NIWFRNNXl6VUN3VzRiRWFZd1U5NldlVGtHQ21rS1I3YmI0RzNMbmg2SFRBXzF1cHRhY2JhVlJ3?oc=5",
+      "judul": "Kampung Aceh Kembali Digerebek, 91 Orang Diamankan, 83 Positif Narkoba",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORDE4eVhkc1BoWUhTazJGd2VvU29mdkFBN1V6TlBhOS0wMUFOUlZPUzhMZG5lQjktWl82V2h6RWk2N0hQY1Rvd1d0LWtiYzFmeEw3WWJXUnlvMnpubWt2ZWx2MWlXc3c4SHM5VVE4ZnJNUXBsbktEVjZQWW5udVNrczF6YlR5eVZ2dDBZdkc1aEFuYVRwTThuMXVZYk9faV85d19fODlR?oc=5",
       "jumlah_media": 2,
       "tayangan_youtube": 0,
       "dicari_di_google": false,
-      "skor": 48
+      "skor": 29
     },
     {
-      "judul": "Majelis Ulama Aceh Larang Warga Rayakan Malam Tahun Baru 2027",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeU1PQmdjRks2Mkx6bEUySmhVM3VudDZmMTVIVnIzeTViVUp0MDlFYk0wSzVhaVhIbVd6QzQtbTdpVXNNVUhBRjJJaEVVRHpibkF0bUxGbHBMNmYwUGRqSzhxLWJ4Z3dKQUVBcXJyazd3Y3RIZHRVTlBWSm5ZRnZjQVJ1M0VEQ1JoMlhNRmE5R1JKaFBxYUl0eXVZVUFobjVsUURsVExUN0hoQQ?oc=5",
-      "jumlah_media": 2,
+      "judul": "Berita Aceh Besar Juara Overall Best Of The Best MATCH 2026",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXdMUGVZWFdwUmJUdzRlaFVyNUJzRGM5aEpGYVNQWXVWN1E5QXJXUVdfNWhlSm1NeVQ5QllSUEVtVDdkMGJ2THRwck1yTHA3bVlXX19uVjE5U2JzdU9MbVhNQkR2RjY5bFI3bFNHLXV0ZkFGR3hSRnNNT21fbE5jWk94YXlUcmhKTXhLXzBxa2pFNjZrelJKZ1E0clpwOHBhWWpmZ3BZeHVIUkNz?oc=5",
+      "jumlah_media": 1,
       "tayangan_youtube": 0,
       "dicari_di_google": false,
-      "skor": 48
-    },
-    {
-      "judul": "4 Terdakwa Korupsi Beasiswa BPSDM Aceh Divonis 9-12 Tahun Penjara - kumparan.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOXRIZThYZDFvQWtsalE1VEV1ZTBJTFFLQTBpQnl1eWJfNmhOcHJLRDdfNjllUHNUYXRNcVB6MWFkWjY1dG1ORldFVjlJdFNpV21RTlVLc3JGTEtFOWtFOC1FSVpDYUExVlp2SHdycEdBMXhkck1UdXUxSEw5VnA5MGVVaHpuYks4b0Q5eTRSV3QtSmtKckVfdVFsZlRjOHRyUjh4SW9IRG96MVNZVlFEMNIBuAFBVV95cUxPbUlLVkVMWlNWNHYwX1FZekZRcE9VaWkxNmE0MlBhYVRKNFkzNHdycGpoNE5xckhDV3ZPZl9PYjVBMDd4enNmdXJ4VEhCWEpxaHdDTkZ6d2tMb3ExUUxmN0VWTy1tNXd4Z29UVFEzLUZUTUNYelFDc2pIdUJ1MnE4RlpuOUxuU0g0MGM5YXMzNDhtZ1pMWV9hUmtzS1dHcEJmRi1XWU8xb2FqMkFWWm5GRndUclpPS1At?oc=5",
-      "jumlah_media": 2,
-      "tayangan_youtube": 0,
-      "dicari_di_google": false,
-      "skor": 48
+      "skor": 15
     },
     {
       "judul": "Pemerintah Aceh Minta Perpanjangan Listrik Gratis Huntara",
@@ -99,7 +123,23 @@
       "jumlah_media": 1,
       "tayangan_youtube": 0,
       "dicari_di_google": false,
-      "skor": 24
+      "skor": 15
+    },
+    {
+      "judul": "PN Tapaktuan, Dinsos & Dinkes Aceh Selatan Perkuat Layanan",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSnJCdUNHTUJvUGdOWHhSclVnN0p5QVNLdHhUeXZ4VVZnaFN4NnpGM2NNUnlXMm9tZUt5UmlXNVRnNi1HNU1NTTNvUktvSkZTS3FWSHBROVNkbnM1dnBrUXROMkg4MlBOaVJZTG1KaHdJT2FyM1BrOFhXUTdvYTBrNXdYTWVMUTU1bkhIX2ViZVRZenFGRHFaSkJaOTN0SFlkQzhiT2ZtTQ?oc=5",
+      "jumlah_media": 1,
+      "tayangan_youtube": 0,
+      "dicari_di_google": false,
+      "skor": 15
+    },
+    {
+      "judul": "Koperasi Sejahtera Mulia Bank Aceh Syariah Salurkan Zakat Perdana ke Baitul Mal Banda Aceh",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUEFhUDVobkFpQ3RfYS1HckV3dG1rMHVfSVV2ZjFOZTZxb2pQcmNINlVYRXVSZG12amhiNER5SmMzVGw4UkRwcjBUMUROdWFOOUFHSFpzZnVpNjZvYnl6Zmk1UzhIaWg2THJSdTFQUmU5TzhWdmhkM1N6M0p2cWlyVXBhU0wxbGhnWUhqZTRYanpLS2xOSDl1ZDZPcExXNTNTcTREY1N4UWtFZnBpWWZobTNPaWxUUkYwVkpsOUxLWkdxcmh6S01nbGMxVjhXU0Z5VzhRXzJkdVc?oc=5",
+      "jumlah_media": 1,
+      "tayangan_youtube": 0,
+      "dicari_di_google": false,
+      "skor": 15
     },
     {
       "judul": "Ramai di Media Sosial Tentang Pengawasan LPG 3 Kg, Ini Respons Pemkab Aceh Tengah dan Pertamina Patra Niaga Aceh",
@@ -107,63 +147,23 @@
       "jumlah_media": 1,
       "tayangan_youtube": 0,
       "dicari_di_google": false,
-      "skor": 24
+      "skor": 15
     },
     {
-      "judul": "PN Tapaktuan & Polres Aceh Selatan Sinergi Tertib Lalin",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRURpYXNSMGZ2Q19QaEdFRGR4SWU0eGNrWkRiSjJ0c3l0RVNVNmxqeW4xNlFoQ3hjUE5DOFU5V2JSZTFCYjB1dU5fOHZXbnNHdUlmemhFcnVhWXY0Z3JBMXhFVExTT2VlNncxaGZaUmpsUHcwSEdjV1JVRjJmV0NLQmE3OVVDX3BPSUh2QndBQVZfTFk4d2VkOE9BdkIyR2VDT2duYw?oc=5",
+      "judul": "AS: Aceh–Sulawesi, Dua Nama dalam Strategi Prabowo Memilih Wakil Presiden",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa3JfcGw5ZWFYOXZiUlBLb2NWSFJ4MUhLLXBWSDhxODg1dlpFblRRR2ltUVFqb0dlZzB1QTdxVEdyMWwwRHhjT1JvN1ZaUzZwNHAwcy1BSGZvXzYwTThIdHJfeE5yeVhQRXJ2UVpuRE9MYzBDVXBFTlA3MF9QYVZ0WVZkeDRRYVlJWjNQSmJOWThRQVUtY2dNOHBEXzVyTWltY3RQaUdYaWRfUdIBrwFBVV95cUxQVXN1ZEE1UlZxTE9UWFhFY09hMmlHWHQ0QVc4dWhyWE1zdjFoMjhFRVZKUXFwVDhVSnVSQjRIRHpQelVYX0tIX3NRekt0WlZyWTNCOW4wRG50N21jQVYwMnA2OC0yS0NfV2xoc1cwd0RGNVVRTjAwQkJ2YS01SUU1MTBybThiVzNJand4ZzB1UGEwZ0VQaVFmcWJmN0pVNUNoTkhvSVdlREg5Ry1QeXZj?oc=5",
       "jumlah_media": 1,
       "tayangan_youtube": 0,
       "dicari_di_google": false,
-      "skor": 24
+      "skor": 15
     },
     {
-      "judul": "Puluhan Personel Polda Aceh Ikuti Seleksi PAG 2026, Polri Perkuat Kualitas SDM",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM1E4Zk1UZ2hvekNxNUx6UUxsQUJiQTdQaldQQkF6ajBYSkc2a2c5VC1BeURjSngtU1A3T1lfenpUUzlwQ3VlVDdGU0EtblJOdGp5Z2NVVWVKTE5zdUw2MUd6Zlo1dXdReUhmV28xaEFWVVoxYWJua0RBZ0J4SE02cThmMXNublpwVV9MaHlVV0ZGRTVIVHpSN3pjaXdSWEtqaHhLN1NtdUYxckVzY3Yxb0RGRnl4eF8zSlhWLVpwaWJ5bTZTdmJsZkl1VEk5U1JQSC12Tl9TOFhrelJ1V2NxMl9QcWF3WlE?oc=5",
+      "judul": "Berita TP PKK Aceh Besar Salurkan Bantuan untuk Lansia di Kota Jantho",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTGZaXzZSRkdmT05tS2hIMk1wM0NfWk94T2Q5eTM0bTRlWTdsYmxOWnctR2NUcE54d091Y3MySFN5c1E5MGoyYkxfeDZFY0ZyQmdpa1JsWExEUmJvNXV0czRxbWliRnR4LVBhckVRampLeW56OWROVVZEaFYyajdjb25kT1N3eVJyUDFfVG9QUmkzZU5iVzhNTWgxeXB6bk5HMUF4OUdURGhKRko5SjA4RHhWbURhTjdGTnc?oc=5",
       "jumlah_media": 1,
       "tayangan_youtube": 0,
       "dicari_di_google": false,
-      "skor": 24
-    },
-    {
-      "judul": "Persiraja Banda Aceh rekrut Lucas Fernandez, pertajam lini serang",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMDAxM1kzb2l2VzR6bnJOMlI5bDB4V1lnS191ZVBKVU9SUXZESlFaWktySnNkbUs1QWtWNmdYMExIUlI2eTgxV3BUU2xzUm50MEM2dXBOemhfR3Z1Uk1td1d2WmxzRnExVGpnTmU1SXE3ZGNicHNPOWEtOVJ6eVJEMHo3MGw3dnctdWRTNDQ1NEQzTkJRTzFJcFVUbnkwcnQtdENTclZkVzNKdw?oc=5",
-      "jumlah_media": 1,
-      "tayangan_youtube": 0,
-      "dicari_di_google": false,
-      "skor": 24
-    },
-    {
-      "judul": "ICOR Tahunan Kabupaten Pidie pada 2025, Peringkat ke-7 di Aceh | Pusat Data Ekonomi dan Bisnis Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdFFuUVFhNWQ3R1RTN2NVTWUzU3gwdDdOU3RWTXJ4QXlubktWRWkyejBOZko5bkhQVlBSRkliNU4wSWxTSHRhMV9QYS1uaTZqeEw4eTBrUXpIY09sanNiSDFKb3VjazZtQS1fZVdkWTlJRDUxWWhLc1RxNUhjVDZ5eWFUWk5rMTB6Z0IxV0dxemFaOF91bW05Y0RLcXRMdVlhYS1NYnVKNHVyV3VyTTRlX01Eamlsc21lODhMTXE4WDhER1V5blpQQW1CQVI?oc=5",
-      "jumlah_media": 1,
-      "tayangan_youtube": 0,
-      "dicari_di_google": false,
-      "skor": 24
-    },
-    {
-      "judul": "Enam Rancangan Qanun Aceh Masuk Tahap Pembahasan, DPR Aceh dan Pemerintah Sampaikan Pandangan",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYm4waV9fT1lNQmN1NllldUxFNjhTYl9jSjRydzB2SnVwNnppd20tOGVNQXBiLXFQTlc1dU9mU2FlQjV5ano1b1NBQW03RXV2Rk9UUVJiZHV6SC1BYjUyMklSZzZRNXhDWlVWY1ZwNVl2eDVSLVFtemRjN0hHSzd3ODBFcW53RW5ITGJ6ZllJWWRQdDFPeVR4MEg3RjU3WUR2QjVaWkNqbVZURWZ5M1N0aHVtNjF2UWhpUmtLNGt3NWxfeE9HWXJuODhWclV1M1RORnZEdVd2YmREUTEtSGNJaw?oc=5",
-      "jumlah_media": 1,
-      "tayangan_youtube": 0,
-      "dicari_di_google": false,
-      "skor": 24
-    },
-    {
-      "judul": "Tutup Kajian ASN 2026, Bupati Haili Yoga Ajak Aparatur Aceh Tengah Perkuat Al-Qur’an, Akhlak dan Integritas",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ2FERjRQZjJyNzVoTW83dFBna2pEUEdxS0pZNXZzWl9RdzBKclJzcTg2SUxEZWp3Skw0bUkyekN1NXl6aHFKTjlkaEJyLXRNM1A1QWMzYWN5T1kyR0duQjdOeTJ0S0IxcW8xN1BQdG15NWpxZVl1N0h2MTU1OUpCa1FTby1UOHk5Q19pdm9VUHZvQWpQbEMyWFJTQnBBUTlLX3VpQmtMRU93ME43dUEyajBHeVpxUldaWWJiVDU4WXFuWHNCRUliZUJvVGJRcnBtZlBUVWl3?oc=5",
-      "jumlah_media": 1,
-      "tayangan_youtube": 0,
-      "dicari_di_google": false,
-      "skor": 24
-    },
-    {
-      "judul": "Berita Staf Ahli Bupati Buka FASI dan Guntara Aceh Besar",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRUV1MnY0NU03bEVxcG5yWXhlcVl0OVlZUEg4N0dvWThCNFR6SmtjN1BLR050OGRXaHRLRkRPU05zcUQxcW9jRTMxc2JULXQwb0x5Mmw3b0FqbXBaemxLc01XZ3Juc05VUkNGa1hqdWJtWG13dExhOXFkendhMHJ4anFUV0QxU29FVE11TEpPckVpYUdHRmZ5QTlpSlVmeWpOZkZzV01Ld0g?oc=5",
-      "jumlah_media": 1,
-      "tayangan_youtube": 0,
-      "dicari_di_google": false,
-      "skor": 24
+      "skor": 15
     }
   ],
   "medsos": []
